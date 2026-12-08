@@ -1,0 +1,52 @@
+﻿{
+    "course_id":  "97307",
+    "sub_id":  "1937831",
+    "course_title":  "软件工程",
+    "session_title":  "2026-12-08第1-3节",
+    "lecture_date":  "2026-12-08",
+    "generated_at":  "2026-12-08T21:05:27+08:00",
+    "base_name":  "97307_1937831",
+    "duration_seconds":  9888,
+    "video_url":  "../../raw/软件工程/2026-12-2 2026-12-08第1-3节/原始数据/97307_1937831.mp4",
+    "artifacts":  {
+                      "transcript_txt":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-2 2026-12-08第1-3节\\原始数据\\97307_1937831.txt",
+                      "subtitle_srt":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-2 2026-12-08第1-3节\\原始数据\\97307_1937831.srt",
+                      "timeline_txt":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-2 2026-12-08第1-3节\\原始数据\\97307_1937831_timeline.txt",
+                      "notes":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-2 2026-12-08第1-3节\\原始数据\\97307_1937831_notes.md"
+                  },
+    "subtitle_word_count":  42911,
+    "chapter_range":  "第十二章 §12.2–§12.4 设计质量、设计概念与设计类 → 第十三章 §13.1–§13.6 软件体系结构设计与 ACD",
+    "chapter_segments":  [
+                             {
+                                 "chapter":  "§12.1 概要设计与详细设计回顾",
+                                 "end":  "07:45",
+                                 "topics":  "数据库、体系结构、接口设计三大部分",
+                                 "start":  "00:00"
+                             },
+                             {
+                                 "chapter":  "§12.2 设计质量准则与 FURPS",
+                                 "end":  "44:27",
+                                 "topics":  "隐含需求、八条质量准则、FURPS 属性与可观测数据",
+                                 "start":  "07:45"
+                             },
+                             {
+                                 "chapter":  "§12.3 设计概念",
+                                 "end":  "01:17:15",
+                                 "topics":  "抽象、模式、模块化成本区间、信息隐藏、重构",
+                                 "start":  "49:34"
+                             },
+                             {
+                                 "chapter":  "§12.4 设计类与低耦合",
+                                 "end":  "02:07:20",
+                                 "topics":  "持久化类与常量类、完整性/原始性/高内聚/低耦合与最少知识原则",
+                                 "start":  "01:17:15"
+                             },
+                             {
+                                 "chapter":  "第十三章 体系结构设计与 ACD",
+                                 "end":  "02:44:50",
+                                 "topics":  "体系结构作用、四种风格（银行混合架构）与上下文图 ACD",
+                                 "start":  "02:07:20"
+                             }
+                         ],
+    "chapter_notes":  "本节讲授第十二章设计质量准则（FURPS）、核心设计概念（模块化、信息隐藏、重构）与设计类（含持久化类与低耦合原则），并进入第十三章讲授体系结构风格（含银行混合架构案例）及体系结构上下文图（ACD）。"
+}

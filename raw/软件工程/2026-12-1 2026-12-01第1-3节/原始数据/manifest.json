@@ -1,0 +1,47 @@
+﻿{
+    "course_id":  "97307",
+    "sub_id":  "1937830",
+    "course_title":  "软件工程",
+    "session_title":  "2026-12-01第1-3节",
+    "lecture_date":  "2026-12-01",
+    "generated_at":  "2026-12-08T20:57:27+08:00",
+    "base_name":  "97307_1937830",
+    "duration_seconds":  9894,
+    "video_url":  "../../raw/软件工程/2026-12-1 2026-12-01第1-3节/原始数据/97307_1937830.mp4",
+    "artifacts":  {
+                      "transcript_txt":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-1 2026-12-01第1-3节\\原始数据\\97307_1937830.txt",
+                      "subtitle_srt":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-1 2026-12-01第1-3节\\原始数据\\97307_1937830.srt",
+                      "timeline_txt":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-1 2026-12-01第1-3节\\原始数据\\97307_1937830_timeline.txt",
+                      "notes":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-1 2026-12-01第1-3节\\原始数据\\97307_1937830_notes.md",
+                      "slides_dir":  "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\软件工程\\2026-12-1 2026-12-01第1-3节\\原始数据\\slides"
+                  },
+    "subtitle_word_count":  41031,
+    "chapter_range":  "第十一章 行为建模与界面建模 → 第十二章 §12.1 设计概念与模型映射",
+    "chapter_segments":  [
+                             {
+                                 "chapter":  "第十章回顾与行为建模引入",
+                                 "end":  "11:55",
+                                 "topics":  "状态图面向分析类、序列图面向用例剧本",
+                                 "start":  "00:00"
+                             },
+                             {
+                                 "chapter":  "第十一章 行为建模",
+                                 "end":  "46:00",
+                                 "topics":  "五步法、事件与状态识别、SafeHome ControlPanel 状态图与序列图",
+                                 "start":  "11:55"
+                             },
+                             {
+                                 "chapter":  "§11.3 Web/Mobile 界面建模",
+                                 "end":  "01:35:50",
+                                 "topics":  "五类界面模型、Data Tree、原型开发四大依据、Configuration 与 Navigation",
+                                 "start":  "52:25"
+                             },
+                             {
+                                 "chapter":  "第十二章 §12.1 设计概念与模型映射",
+                                 "end":  "02:44:54",
+                                 "topics":  "概要设计（数据/架构/接口/UI）与详细设计及分析模型映射依据",
+                                 "start":  "02:01:55"
+                             }
+                         ],
+    "chapter_notes":  "本节完成第十一章行为建模（状态图、序列图）与 Web/Mobile 用户界面建模，随后进入第十二章讲授设计概念以及从分析模型到概要设计（数据、架构与控制类、接口）和详细设计的映射依据。"
+}
