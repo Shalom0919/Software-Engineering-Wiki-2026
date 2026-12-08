@@ -1,0 +1,33 @@
+{
+  "course_id": "96510",
+  "sub_id": "1924002",
+  "course_title": "区块链导论",
+  "session_title": "2026-11-30第9-10节",
+  "base_name": "96510_1924002",
+  "artifacts": {
+    "srt": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\96510_1924002.srt",
+    "txt": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\96510_1924002.txt",
+    "notes": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\96510_1924002_notes.md",
+    "timeline": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\96510_1924002_timeline.txt",
+    "slides": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\slides\\index.json",
+    "transcript_txt": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\96510_1924002.txt",
+    "subtitle_srt": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\96510_1924002.srt",
+    "timeline_txt": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\96510_1924002_timeline.txt",
+    "slides_dir": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\slides",
+    "slide_index": "C:\\Users\\Aemeath\\Helper\\2027\\SE\\course-wiki\\raw\\区块链导论\\2026-11-6 2026-11-30第9-10节\\原始数据\\slides\\index.json"
+  },
+  "duration_seconds": 5171,
+  "session_date": "2026-11-30",
+  "media_duration_seconds": 5673.621313,
+  "transcript_end_seconds": 5171.16,
+  "transcription_status": "tail_unverified",
+  "transcription_note": "字幕结束于01:26:11；媒体时长01:34:34。末尾补充识别服务返回HTTP 412，尾段尚未核实。",
+  "note_style": "standard",
+  "note_status": "transcript_with_tail_slide_supplement",
+  "note_coverage": "口述转写至86:11；86:11至90:30补充内容来自课堂展示截图，不代表尾段口述转写完成。",
+  "subtitle_word_count": 21292,
+  "date": "2026-11-30",
+  "generated_at": "2026-12-04T16:00:00+08:00",
+  "video_url": "https://look.tongji.edu.cn/play/1/newdefault/2026/11/30/CD568812888589F6759CA413F420B892_1920_1080.mp4?clientUUID=474e2975-b9c3-4847-8278-bc49fea1560f&t=419442-1796368512-d5e4ba183c24badb88cd14fb2780498f",
+  "lecture_url": ""
+}
