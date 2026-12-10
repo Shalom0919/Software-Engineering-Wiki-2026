@@ -35,3 +35,7 @@ python -m llmwiki serve --port 8765
 音视频文件保留在本地，不进入 Git；克隆仓库后可阅读笔记、字幕和截图，视频链接需要补回对应本地录像。`site/` 为生成目录，不提交。
 
 GitHub Pages 工作流仅允许手动触发，需先配置仓库的 Pages 服务。
+
+## 致谢与来源
+
+本仓库的课程索引、转写整理与静态知识库构建功能 Fork / 衍生自 [look-tongji-notes](https://github.com/WALKERKILLER/look-tongji-notes)（作者：WALKERKILLER；该项目后续发展迁移至 [Coursive](https://github.com/WALKERKILLER/Coursive)）。
